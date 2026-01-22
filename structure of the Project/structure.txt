@@ -1,0 +1,15 @@
+africa-infinity-wealth/
+├── index.html          # Homepage
+├── style.css          # Main styles
+├── script.js          # Main JavaScript
+├── images/            # Image assets
+└── pages/
+    ├── platform.html  # Pillar 1: Content Platform
+    ├── phones.html    # Pillar 2: Eagle Eyes Phones
+    ├── ai-master.html # Pillar 3: AI Content Mastering
+    ├── credit.html    # Pillar 4: Credit Centre
+    ├── payments.html  # Pillar 5: Global Payments
+    ├── partnerships.html # Pillar 6: Brand Partnerships
+    ├── impact.html    # Pillar 7: Community Impact
+    ├── university.html # Pillar 8: Creator University
+    └── coin.html      # Pillar 9: Content Coin
